@@ -1,0 +1,4 @@
+requests
+nltk
+textblob
+python-dotenv
